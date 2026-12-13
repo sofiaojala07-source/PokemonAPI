@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pokémon Evoluutioketju</title>
+  <link href="https://fonts.googleapis.com/css2?family=Luckiest+Guy&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="evoluutio.css">
+  <title>PokéFinder</title>
+</head>
+<body>
+    <nav>
+      <a class="nav-active" href="../.pääsivu/index.html">Pääsivu</a>
+      <a class="nav-active" href="../evoluutiot/evoluutio.html">Evoluutioketjut</a>
+      <a class="nav-active" href="../lista/lista.html">Pokémon Lista</a>
+      <h1>PokéFinder</h1>
+    </nav>
+<section class="search-section">
+  <h2>Evoluutioketju</h2>
+
+  <input type="text" id="searchInput" placeholder="Kirjoita Pokémonin nimi...">
+  <button id="searchBtn">Hae</button>
+  <p id="errorMsg" style="color: #ff4d4d;"></p>
+</section>
+  <section id="result" class="result-card hidden"></section>
+  <script src="evoluutio.js"></script>
+</body>
+
+<footer>
+    <p>PokéFinder — tiedot haetaan avoimesta <a href="https://pokeapi.co/" target="_blank">PokéAPI:sta</a>.
+    Tämä on harjoitustyö.</p>
+  </footer>
+
+</html>
+

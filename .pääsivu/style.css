@@ -1,0 +1,162 @@
+/* === FONTIT JA VÄRIT === */
+nav {
+  width: 100%;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  padding: 0.2rem 0;
+  font-family: 'Luckiest Guy', cursive;
+  text-align: end;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(180deg, #3a64ce 0%, #607dc9 100%);
+  color: #fff;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.nav-active {
+  padding: 0 1rem;
+  background-color: #053e7a;
+  border-radius: 10px;
+  background-size: cover
+  }
+.nav-active:hover {
+  background-color: #ffcb05;
+  color: #2a75bb;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* Vaakasuora keskitys */
+  justify-content: flex-start; 
+  width: 100%;
+}
+
+/* === OTSIKOT === */
+h1{
+  font-family: 'Luckiest Guy', cursive;
+  color: #ffee00; /* Pokémon-keltainen */
+  text-align: left;
+  text-shadow: 3px 3px #2a75bb;
+  letter-spacing: 4px;
+  justify-content: flex-start;
+}
+
+h2 {
+  font-family: 'Luckiest Guy', cursive;
+  color: #ffee00; /* Pokémon-keltainen */
+  text-align: center;
+  text-shadow: 3px 3px #2a75bb;
+  letter-spacing: 4px;
+}
+
+/* === HAKUPALIKKA === */
+.search-section {
+  margin-top: 2rem;
+  background: #fff;
+  color: #333;
+  padding: 1.5rem 2rem;
+  border-radius: 20px;
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  width: 320px;
+}
+
+.search-bar {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-top: 1rem;
+}
+
+input {
+  padding: 10px;
+  border-radius: 10px;
+  border: 2px solid #2a75bb;
+  width: 160px;
+  font-size: 14px;
+}
+
+button {
+  padding: 10px 15px;
+  background-color: #ffcb05;
+  border: none;
+  border-radius: 10px;
+  font-weight: 600;
+  color: #2a75bb;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background-color: #2a75bb;
+  color: #fff;
+}
+
+/* === TULOSKORTTI === */
+.result-card {
+  margin-top: 2rem;
+  padding: 2rem;
+  border-radius: 20px;
+  background: linear-gradient(135deg, #fff 40%, #eee);
+  color: #333;
+  text-align: center;
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease;
+  width: 280px;
+}
+
+.result-card img {
+  width: 120px;
+  height: 120px;
+}
+
+.result-card:hover {
+  transform: scale(1.05);
+}
+
+/* === Virheet ja piilotus === */
+.error {
+  color: #ff4d4d;
+  font-weight: 600;
+  margin-top: 10px;
+}
+
+.hidden {
+  display: none;
+}
+
+/* === Animaatiot kortille === */
+@keyframes popIn {
+  0% { transform: scale(0.5); opacity: 0; }
+  80% { transform: scale(1.05); opacity: 1; }
+  100% { transform: scale(1); }
+}
+
+@keyframes pulseGlow {
+  0% { box-shadow: 0 0 20px rgba(255,255,255,0.4); }
+  50% { box-shadow: 0 0 40px rgba(255,255,255,0.8); }
+  100% { box-shadow: 0 0 20px rgba(255,255,255,0.4); }
+}
+
+a:-webkit-any-link {
+    color: #ffee00;
+    cursor: pointer;
+    text-decoration: none;
+    }
+
+  footer {
+    margin-top: auto;
+    padding: 1rem 0;
+    text-align: center;
+    font-size: 0.9rem;
+    color: #fff;
+    font-family: 'Luckiest Guy', cursive;
+  }

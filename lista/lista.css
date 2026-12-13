@@ -1,0 +1,81 @@
+:root{
+  --bg: #053e7a; /* match other pages */
+  --card-bg: #ffffff;
+  --btn: #ffee00; /* buttons */
+  --text: #000000;
+  --muted: #eee;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  /* use Luckiest Guy for all text on this site to match other pages */
+  font-family: 'Luckiest Guy', cursive;
+  color:var(--btn);
+    background: linear-gradient(180deg, #3a64ce 0%, #607dc9 100%);
+  min-height:100vh;
+}
+nav{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:14px 20px;
+  background: rgba(255,255,255,0.06);
+  backdrop-filter: blur(6px);
+  border-bottom:1px solid rgba(0,0,0,.08);
+}
+nav h1{ font-family:'Luckiest Guy'; font-size:24px; color:var(--btn); margin:0 }
+.nav-links{ display:flex; gap:12px; align-items:center }
+nav a{ text-decoration:none; color:var(--btn); font-weight:700 }
+
+/* match nav-active style used on other pages */
+.nav-active{
+  padding:0 1rem;
+  background-color: #053e7a;
+  border-radius:10px;
+}
+.nav-active:hover{
+  background-color: var(--btn);
+  color: #053e7a;
+}
+
+main{ padding:18px 20px }
+h2{ margin:6px 0 14px 0 }
+
+.list-wrapper{
+  max-height: calc(100vh - 200px);
+  overflow-y:auto;
+  padding-right:6px;
+}
+.grid{ list-style:none; display:grid; grid-template-columns:repeat(3,1fr); gap:12px; padding:0; margin:0 }
+.grid li{ background:var(--card-bg); border-radius:10px; box-shadow:0 6px 18px rgba(20,24,40,0.06); padding:8px; display:flex; align-items:center; justify-content:center }
+
+.poke-btn{ width:100%; border:0; padding:10px; border-radius:8px; color:var(--053e7a); text-transform:capitalize; font-weight:600; display:flex; align-items:center; gap:10px; cursor:pointer }
+.poke-btn[style]{ color: white; /* if JS sets inline background (type colors), keep text white for contrast */ }
+
+/* generic UI buttons use the requested yellow */
+button, .modal-close{
+  background: var(--btn);
+  color: #053e7a;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight:700;
+}
+button:hover, .modal-close:hover{ opacity:0.95 }
+.poke-btn img{ width:64px; height:64px; object-fit:contain; filter:drop-shadow(0 4px 6px rgba(0,0,0,0.12)) }
+.poke-name{ font-size:14px }
+
+#loading{ padding:12px; color:var(--muted) }
+
+.modal{ position:fixed; inset:0; display:flex; align-items:center; justify-content:center; background:rgba(0,0,0,0.35); z-index:40 }
+.modal.hidden{ display:none }
+.modal-content{ background:var(--card-bg); padding:18px; border-radius:10px; width:320px; max-width:95%; position:relative }
+.modal-close{ position:absolute; right:8px; top:6px; border:0; background:transparent; font-size:22px; cursor:pointer }
+.modal-body img{ width:140px; display:block; margin:0 auto }
+.types{ display:flex; gap:8px; justify-content:center; margin:8px 0 }
+.type-pill{ padding:6px 10px; border-radius:999px; color:white; font-weight:700; text-transform:capitalize }
+
+/* responsive: on small screens make 2 per row */
+@media (max-width:720px){ .grid{ grid-template-columns:repeat(2,1fr) } }
+@media (max-width:420px){ .grid{ grid-template-columns:repeat(1,1fr) } }

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PokéFinder — Lista</title>
+  <link href="https://fonts.googleapis.com/css2?family=Luckiest+Guy&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="lista.css">
+</head>
+<body>
+  <nav>
+    <h1>PokéFinder</h1>
+    <div class="nav-links">
+      <a class="nav-active" href="../.pääsivu/index.html">Pääsivu</a>
+      <a class="nav-active" href="../evoluutiot/evoluutio.html">Evoluutioketjut</a>
+      <a class="nav-active" href="../lista/lista.html">Pokémon Lista</a>
+    </div>
+  </nav>
+
+  <main>
+    <h2>Pokémon Lista</h2>
+    <div class="list-wrapper">
+      <div id="loading">Ladataan pokémoneja…</div>
+      <ul id="pokemonList" class="grid"></ul>
+    </div>
+  </main>
+
+  <div id="modal" class="modal hidden" aria-hidden="true">
+    <div class="modal-content">
+      <button id="modalClose" class="modal-close">×</button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <footer>
+    <p>PokéFinder — tiedot haetaan avoimesta <a href="https://pokeapi.co/" target="_blank">PokéAPI:sta</a>. Tämä on harjoitustyö.</p>
+  </footer>
+
+  <script src="lista.js"></script>
+</body>
+</html>
